@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+*.db
+*.opendb
+*.vsp
+*.vsidx
+
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+
+# Others
+*.cache

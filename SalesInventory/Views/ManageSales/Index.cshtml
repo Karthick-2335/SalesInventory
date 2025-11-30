@@ -1,0 +1,22 @@
+﻿
+@{
+    <h2>Upload CSV</h2>
+
+    <form asp-controller="ManageSales" asp-action="Upload" method="post" enctype="multipart/form-data">
+        @Html.AntiForgeryToken()
+
+        <div class="mb-3">
+            <label for="file" class="form-label">CSV file</label>
+            <input type="file" id="file" name="file" accept=".csv" class="form-control" />
+            <span class="text-danger">@ViewData["Error"]</span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Upload</button>
+    </form>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success mt-3">@TempData["Success"]</div>
+    }
+}
+
